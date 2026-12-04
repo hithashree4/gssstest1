@@ -57,7 +57,7 @@ jobs:
        
 
       - name: Run Hello World Program
-        run: java -cp target/classes com.example.test2.App
+        run: java -cp target/classes com.example1.test2
 
       
 
